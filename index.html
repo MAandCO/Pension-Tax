@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stop paying unnecessary UK pension tax. Expert NT code application services for British expats. Get your money back and receive your pension gross.">
+    <meta name="keywords" content="NT tax code, expat pension tax, UK pension tax relief, British expats, pension tax savings">
+    <title>Stop Paying Unnecessary UK Pension Tax | NT Code Experts | MA & Co Accountants</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy: #0f1f3d;
+            --deep-blue: #1a3a5c;
+            --gold: #d4af37;
+            --bright-gold: #f4c542;
+            --cream: #fef9f3;
+            --light-grey: #f5f7fa;
+            --text-dark: #1a1a1a;
+            --text-medium: #4a4a4a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: var(--cream);
+        }
+        
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--deep-blue) 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(244, 197, 66, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .hero-pattern {
+            position: absolute;
+            top: 0;
+            right: -10%;
+            width: 60%;
+            height: 100%;
+            opacity: 0.03;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 35px, var(--gold) 35px, var(--gold) 36px),
+                repeating-linear-gradient(-45deg, transparent, transparent 35px, var(--gold) 35px, var(--gold) 36px);
+            animation: patternFloat 20s ease-in-out infinite;
+        }
+        
+        @keyframes patternFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(15, 31, 61, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            animation: slideDown 0.6s ease-out;
+        }
+        
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5em;
+            font-weight: 900;
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+        
+        .nav-cta {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            font-size: 0.95em;
+        }
+        
+        .nav-cta:hover {
+            background: var(--bright-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+        
+        .hero-content {
+            padding-top: 120px;
+            padding-bottom: 80px;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.15);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: var(--bright-gold);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85em;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5em;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            letter-spacing: -0.02em;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+        
+        .hero-highlight {
+            color: var(--bright-gold);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.4em;
+            margin-bottom: 40px;
+            max-width: 700px;
+            line-height: 1.6;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 50px;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+        
+        .stat {
+            text-align: left;
+        }
+        
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            font-weight: 900;
+            color: var(--bright-gold);
+            line-height: 1;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.95em;
+            opacity: 0.8;
+            margin-top: 8px;
+        }
+        
+        .hero-ctas {
+            display: flex;
+            gap: 20px;
+            animation: fadeInUp 1s ease-out 1s both;
+        }
+        
+        .cta-primary {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 20px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 10px 40px rgba(212, 175, 55, 0.3);
+        }
+        
+        .cta-primary:hover {
+            background: var(--bright-gold);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 50px rgba(212, 175, 55, 0.4);
+        }
+        
+        .cta-secondary {
+            background: transparent;
+            color: white;
+            padding: 20px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            display: inline-block;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .cta-secondary:hover {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.1);
+            transform: translateY(-3px);
+        }
+        
+        /* Problem Section */
+        .problem-section {
+            background: white;
+            padding: 120px 0;
+            position: relative;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+        
+        .section-label {
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5em;
+            font-weight: 900;
+            color: var(--navy);
+            line-height: 1.2;
+            margin-bottom: 25px;
+            letter-spacing: -0.02em;
+        }
+        
+        .section-subtitle {
+            font-size: 1.3em;
+            color: var(--text-medium);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .problem-card {
+            background: var(--light-grey);
+            padding: 40px;
+            border-radius: 20px;
+            position: relative;
+            transition: all 0.4s ease;
+        }
+        
+        .problem-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gold), var(--bright-gold));
+            border-radius: 20px 20px 0 0;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .problem-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+        }
+        
+        .problem-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .problem-icon {
+            font-size: 3em;
+            margin-bottom: 25px;
+            display: block;
+        }
+        
+        .problem-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6em;
+            color: var(--navy);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .problem-card p {
+            color: var(--text-medium);
+            line-height: 1.7;
+        }
+        
+        /* Solution Section */
+        .solution-section {
+            background: var(--navy);
+            color: white;
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .solution-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .solution-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        
+        .solution-text h2 {
+            color: white;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        
+        .solution-text p {
+            font-size: 1.2em;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .solution-features {
+            display: grid;
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        
+        .feature-check {
+            width: 32px;
+            height: 32px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: bold;
+            color: var(--navy);
+        }
+        
+        .feature-item h4 {
+            font-size: 1.2em;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+        
+        .feature-item p {
+            font-size: 1em;
+            opacity: 0.8;
+            margin: 0;
+        }
+        
+        .solution-visual {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 30px;
+            padding: 50px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+        }
+        
+        .savings-calculator {
+            text-align: center;
+        }
+        
+        .calculator-label {
+            font-size: 0.9em;
+            opacity: 0.8;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .calculator-amount {
+            font-family: 'Playfair Display', serif;
+            font-size: 5em;
+            font-weight: 900;
+            color: var(--bright-gold);
+            line-height: 1;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .calculator-period {
+            font-size: 1.2em;
+            opacity: 0.7;
+            display: block;
+            margin-bottom: 40px;
+        }
+        
+        .calculator-breakdown {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: left;
+        }
+        
+        .breakdown-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .breakdown-row:last-child {
+            border-bottom: none;
+            font-weight: 700;
+            font-size: 1.2em;
+            color: var(--bright-gold);
+        }
+        
+        /* Process Section */
+        .process-section {
+            background: var(--cream);
+            padding: 120px 0;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 60px;
+            position: relative;
+        }
+        
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 60px;
+            left: 12.5%;
+            right: 12.5%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold) 0%, var(--gold) 25%, var(--gold) 50%, var(--gold) 75%, var(--gold) 100%);
+            z-index: 0;
+        }
+        
+        .process-step {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            transition: all 0.3s ease;
+        }
+        
+        .process-step:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+        }
+        
+        .step-number {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--gold), var(--bright-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            font-weight: 900;
+            color: var(--navy);
+            margin: 0 auto 25px;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+        
+        .process-step h3 {
+            font-size: 1.3em;
+            color: var(--navy);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .process-step p {
+            color: var(--text-medium);
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+        
+        /* Testimonials */
+        .testimonials-section {
+            background: white;
+            padding: 120px 0;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .testimonial-card {
+            background: var(--light-grey);
+            padding: 40px;
+            border-radius: 20px;
+            position: relative;
+        }
+        
+        .testimonial-quote {
+            font-size: 1.1em;
+            line-height: 1.7;
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--gold), var(--bright-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: var(--navy);
+            font-size: 1.2em;
+        }
+        
+        .author-info h4 {
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 3px;
+        }
+        
+        .author-info p {
+            font-size: 0.9em;
+            color: var(--text-medium);
+        }
+        
+        .stars {
+            color: var(--gold);
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            background: var(--cream);
+            padding: 120px 0;
+        }
+        
+        .faq-container {
+            max-width: 900px;
+            margin: 60px auto 0;
+        }
+        
+        .faq-item {
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            border-color: var(--gold);
+        }
+        
+        .faq-question {
+            padding: 30px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1.2em;
+            color: var(--navy);
+        }
+        
+        .faq-icon {
+            font-size: 1.5em;
+            color: var(--gold);
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-answer {
+            padding: 0 30px 30px;
+            color: var(--text-medium);
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--deep-blue) 100%);
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .final-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 30% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 50%, rgba(244, 197, 66, 0.08) 0%, transparent 50%);
+        }
+        
+        .final-cta .container {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .final-cta h2 {
+            color: white;
+            margin-bottom: 25px;
+            font-size: 3.5em;
+        }
+        
+        .final-cta p {
+            font-size: 1.4em;
+            margin-bottom: 50px;
+            opacity: 0.9;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .final-cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--navy);
+            color: white;
+            padding: 60px 0 30px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-about h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8em;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+        
+        .footer-about p {
+            opacity: 0.8;
+            line-height: 1.7;
+        }
+        
+        .footer-links h4 {
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--gold);
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            opacity: 1;
+            color: var(--gold);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.6;
+            font-size: 0.9em;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            h1 {
+                font-size: 3.5em;
+            }
+            
+            h2 {
+                font-size: 2.8em;
+            }
+            
+            .problem-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .process-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .process-steps::before {
+                display: none;
+            }
+            
+            .solution-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+            
+            h1 {
+                font-size: 2.5em;
+            }
+            
+            h2 {
+                font-size: 2.2em;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .hero-ctas,
+            .final-cta-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+            
+            .calculator-amount {
+                font-size: 3.5em;
+            }
+        }
+        
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="https://www.maandcoaccountants.com/" class="logo">MA & Co</a>
+            <a href="https://calendly.com/maandcoaccountants-info/15-minute-free-consultation?month=2025-11" class="nav-cta">Book Free Consultation</a>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-pattern"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🇬🇧 Expert UK Tax Services for Expats</span>
+                <h1>
+                    Stop Paying<br>
+                    <span class="hero-highlight">Unnecessary Pension Tax</span>
+                </h1>
+                <p class="hero-subtitle">
+                    British expat? Receiving a UK pension abroad? You could be overpaying thousands in UK tax every year. Get your NT code and receive your full pension gross—legally and permanently.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">£6,000</span>
+                        <span class="stat-label">Average Annual Savings</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4-8</span>
+                        <span class="stat-label">Weeks to Approval</span>
+                    </div>
+                </div>
+                
+                <div class="hero-ctas">
+                    <a href="https://calendly.com/maandcoaccountants-info/15-minute-free-consultation?month=2025-11" class="cta-primary">Get Your NT Code →</a>
+                    <a href="#how-it-works" class="cta-secondary">How It Works</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Problem</span>
+                <h2>Are You Losing Money<br>Every Month?</h2>
+                <p class="section-subtitle">
+                    Most British expats don't realise they're paying UK tax on their pension unnecessarily. Here's what's happening to your hard-earned money:
+                </p>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <span class="problem-icon">💸</span>
+                    <h3>20% Tax Deducted</h3>
+                    <p>HMRC automatically deducts 20% UK tax from your pension at source, even though you live abroad and may not owe UK tax.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <span class="problem-icon">⏳</span>
+                    <h3>Cash Flow Crisis</h3>
+                    <p>Thousands of pounds tied up in overpaid tax. Claiming refunds takes months and requires complex paperwork—if you know to claim at all.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <span class="problem-icon">📋</span>
+                    <h3>Bureaucratic Nightmare</h3>
+                    <p>Confusing forms, strict requirements, and dealing with HMRC from abroad. One mistake means rejection and starting over.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="solution-content">
+                <div class="solution-text">
+                    <span class="section-label">The Solution</span>
+                    <h2>The NT Code:<br>Your Pension, Tax-Free</h2>
+                    <p>
+                        An NT (No Tax) code is a special HMRC designation that stops UK tax deductions on your pension altogether. With an NT code, you receive your full pension gross—no deductions, no refund claims, no hassle.
+                    </p>
+                    
+                    <div class="solution-features">
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Immediate Cash Flow Improvement</h4>
+                                <p>Receive 100% of your pension from day one—no more 20% deductions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Permanent Solution</h4>
+                                <p>Once approved, your NT code stays active as long as you remain eligible</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Completely Legal</h4>
+                                <p>Leverages Double Taxation Agreements between the UK and your country of residence</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Zero Ongoing Admin</h4>
+                                <p>No annual refund claims, no tax return complexity, no dealing with HMRC</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="solution-visual">
+                    <div class="savings-calculator">
+                        <span class="calculator-label">Your Potential Annual Savings</span>
+                        <span class="calculator-amount">£6,000</span>
+                        <span class="calculator-period">per year</span>
+                        
+                        <div class="calculator-breakdown">
+                            <div class="breakdown-row">
+                                <span>Annual Pension</span>
+                                <span>£30,000</span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span>UK Tax Deducted (20%)</span>
+                                <span style="color: #ef4444;">-£6,000</span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span>What You Actually Receive</span>
+                                <span>£24,000</span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span>With NT Code</span>
+                                <span>£30,000 ✓</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Process Section -->
+    <section class="process-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">How It Works</span>
+                <h2>Get Your NT Code in<br>4 Simple Steps</h2>
+                <p class="section-subtitle">
+                    We handle everything for you—from eligibility assessment to HMRC submission and follow-up.
+                </p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Free Consultation</h3>
+                    <p>15-minute call to assess your eligibility, explain the process, and answer all your questions.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Document Preparation</h3>
+                    <p>We gather required documents, complete all forms perfectly, and obtain necessary certifications.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>HMRC Submission</h3>
+                    <p>We submit your application directly to HMRC and handle all correspondence on your behalf.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Approval & Implementation</h3>
+                    <p>Once approved, your NT code is applied. You start receiving your full pension immediately.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Success Stories</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-quote">
+                        "I'd been losing £500 every month to UK tax for three years. MA & Co sorted my NT code in 6 weeks—I'm now £6,000 better off annually. Wish I'd found them sooner!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JM</div>
+                        <div class="author-info">
+                            <h4>James Mitchell</h4>
+                            <p>Retired in Spain</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-quote">
+                        "Professional, efficient, and totally stress-free. They explained everything clearly, handled all the paperwork, and kept me updated throughout. Excellent service."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SC</div>
+                        <div class="author-info">
+                            <h4>Sarah Collins</h4>
+                            <p>Living in Portugal</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-quote">
+                        "I tried to do this myself and got nowhere. MA & Co knew exactly what HMRC needed and got it done right the first time. Worth every penny for the peace of mind."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DP</div>
+                        <div class="author-info">
+                            <h4>David Patterson</h4>
+                            <p>Expat in Cyprus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FAQ</span>
+                <h2>Common Questions</h2>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Who is eligible for an NT code?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        You're eligible if you're a non-UK resident receiving a UK pension and your country of residence has a Double Taxation Agreement with the UK that allows pension taxation in the residence country only. Most popular expat destinations qualify, including Spain, France, Portugal, Australia, UAE, and many more.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Will I still pay tax on my pension?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        An NT code stops UK tax deductions only. You'll still need to declare your pension income in your country of residence and pay tax according to local tax laws. However, many countries offer more favourable pension tax rates than the UK.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How long does the process take?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        HMRC typically processes NT code applications within 4-8 weeks. We handle all the paperwork and follow-up, so you don't need to chase them. Once approved, the code is applied immediately and your next pension payment will be tax-free.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What if I've already paid UK tax on my pension?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        You can claim a refund for overpaid UK tax, typically for the current tax year and up to the previous four tax years. We can help you with this process alongside your NT code application.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What happens if I return to the UK?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        You must notify HMRC immediately if you become UK resident again. Your NT code will be withdrawn, and your pension will be subject to UK income tax as normal. We provide clear guidance on your ongoing obligations.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Stop Overpaying?</h2>
+            <p>
+                Book a free 15-minute consultation today. We'll assess your eligibility, explain the process, and show you exactly how much you could save.
+            </p>
+            <div class="final-cta-buttons">
+                <a href="https://calendly.com/maandcoaccountants-info/15-minute-free-consultation?month=2025-11" class="cta-primary">Book Free Consultation</a>
+                <a href="https://www.maandcoaccountants.com/" class="cta-secondary">Learn More About Us</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>MA & Co Accountants</h3>
+                    <p>
+                        Expert UK accounting and tax services for British expats worldwide. We specialise in NT code applications, expat tax planning, and cross-border tax compliance.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="https://www.maandcoaccountants.com/">Home</a></li>
+                        <li><a href="https://www.maandcoaccountants.com/">Services</a></li>
+                        <li><a href="https://www.maandcoaccountants.com/">About Us</a></li>
+                        <li><a href="https://www.maandcoaccountants.com/">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Get Started</h4>
+                    <ul>
+                        <li><a href="https://calendly.com/maandcoaccountants-info/15-minute-free-consultation?month=2025-11">Book Consultation</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="https://www.maandcoaccountants.com/">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 MA & Co Accountants. All rights reserved. Professional accounting services for British expats worldwide.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Simple FAQ toggle
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+            const icon = item.querySelector('.faq-icon');
+            
+            answer.style.display = 'none';
+            
+            question.addEventListener('click', () => {
+                const isOpen = answer.style.display === 'block';
+                answer.style.display = isOpen ? 'none' : 'block';
+                icon.textContent = isOpen ? '+' : '−';
+            });
+        });
+    </script>
+</body>
+</html>
